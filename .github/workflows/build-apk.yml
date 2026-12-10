@@ -23,6 +23,7 @@ jobs:
           echo "$(dirname "$SDKMANAGER")" >> "$GITHUB_PATH"
           yes | "$SDKMANAGER" --licenses >/dev/null || true
           "$SDKMANAGER" --install "platforms;android-35" "build-tools;35.0.0" "platform-tools"
+          
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
